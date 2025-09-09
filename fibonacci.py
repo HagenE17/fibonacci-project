@@ -1,5 +1,6 @@
-# fibonacci.py - Version 1
-# This script calculates the first 10 Fibonacci numbers.
+# fibonacci.py - Version 2 (in dev branch)
+# This script calculates the first 10 Fibonacci numbers
+# and prints them in a user-friendly format.
 
 def calculate_fibonacci(n):
     """Calculates the first n Fibonacci numbers."""
@@ -11,8 +12,14 @@ def calculate_fibonacci(n):
     return sequence
 
 
+def display_sequence(sequence):
+    """Prints each number in the sequence on a new line."""
+    print("Fibonacci Sequence:")
+    for number in sequence:
+        print(number)
+
+
 if __name__ == "__main__":
     num_terms = 10
     fib_sequence = calculate_fibonacci(num_terms)
-    print(f"The first {num_terms} Fibonacci numbers are:")
-    print(fib_sequence)
+    display_sequence(fib_sequence)
